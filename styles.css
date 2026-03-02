@@ -3,5 +3,11 @@
 }
 .content{
     display: grid;
-    grid-template-columns:25% 75%
+    grid-template-columnm: 15% 85%
+}
+.menu{
+    background-color: rgb(245, 166, 248);
+}
+.content{
+    background-color: lightpink;
 }
